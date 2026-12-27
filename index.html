@@ -1,86 +1,249 @@
 <!DOCTYPE html>
-<html lang="it">
+<html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Novanta Minuti — Legal</title>
-<meta name="robots" content="index,follow">
-<style>
-  :root { color-scheme: dark; }
-  * { box-sizing: border-box; }
-  body {
-    margin: 0; min-height: 100vh; padding: 48px 20px;
-    font-family: system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
-    line-height: 1.65; color: #FFFFFF;
-    background: linear-gradient(180deg, #0A1322 0%, #05080F 100%);
-    background-attachment: fixed;
-  }
-  main { max-width: 720px; margin: 0 auto; }
-  .brand { display: flex; align-items: center; gap: 18px; margin-bottom: 34px; }
-  .mark {
-    flex: 0 0 auto; width: 72px; height: 72px; border-radius: 50%;
-    border: 2px solid rgba(200,255,46,.75);
-    display: flex; align-items: center; justify-content: center;
-    font-weight: 900; font-size: 28px; letter-spacing: -1px; color: #FFFFFF;
-    box-shadow: 0 0 32px rgba(30,58,95,.8);
-  }
-  .mark span { color: #C8FF2E; }
-  .kicker { color: #C7D2E0; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; margin: 0 0 4px; }
-  h1 { margin: 0; font-size: clamp(28px, 6vw, 42px); line-height: 1.1; letter-spacing: -.5px; }
-  .bar { width: 72px; height: 5px; border-radius: 3px; background: #C8FF2E; margin: 26px 0; }
-  p { color: #FFFFFF; margin: 0 0 16px; }
-  .muted { color: #C7D2E0; }
-  a { color: #C8FF2E; }
-  .cards { display: grid; gap: 14px; margin: 28px 0; }
-  .card {
-    display: block; padding: 18px 20px; border-radius: 14px; text-decoration: none;
-    border: 1px solid rgba(199,210,224,.22); background: rgba(30,58,95,.28);
-    transition: border-color .15s ease, background .15s ease;
-  }
-  .card:hover, .card:focus-visible { border-color: #C8FF2E; background: rgba(30,58,95,.45); }
-  .card strong { display: block; color: #FFFFFF; font-size: 18px; }
-  .card small { color: #C7D2E0; font-size: 13px; }
-  footer { margin-top: 40px; padding-top: 18px; border-top: 1px solid rgba(199,210,224,.18); font-size: 13px; color: #C7D2E0; }
-</style>
+<meta name="color-scheme" content="dark">
+<meta name="description" content="Novanta Minuti Publisher is a Windows desktop tool to prepare, review and publish vertical football clips to TikTok through the official Login Kit and Content Posting APIs.">
+<title>Novanta Minuti Publisher — Desktop TikTok publisher for vertical football clips</title>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
-<main>
-  <div class="brand">
-    <div class="mark" aria-hidden="true">90<span>'</span></div>
-    <div>
-      <p class="kicker">Calcio d'archivio · Telecronaca italiana</p>
-      <h1>Novanta Minuti</h1>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html#top">
+      <span class="brand-mark" aria-hidden="true">90'</span>
+      <span class="brand-name">NOVANTA MINUTI <span>Publisher</span></span>
+    </a>
+    <nav class="nav" aria-label="Main navigation">
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#screenshots">Screenshots</a>
+      <a href="#support">Support</a>
+      <a href="privacy.html">Privacy</a>
+      <a href="terms.html">Terms</a>
+      <a class="nav-cta" href="#how-it-works">Review flow</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <div class="eyebrow">Desktop app · TikTok Developer Review</div>
+        <h1>Review and publish vertical football clips on <span>TikTok</span>.</h1>
+        <p class="hero-lead">
+          Novanta Minuti Publisher is a Windows desktop application that runs locally on your computer.
+          It prepares vertical 9:16 football clips, lets you preview each clip in the app, and publishes it to
+          your own TikTok account through the official TikTok for Developers APIs: Login Kit (Desktop OAuth 2.0 with PKCE)
+          and the Content Posting API.
+        </p>
+        <p class="hero-lead">
+          Every upload is started by you. You select the clip, edit the caption, choose the privacy level,
+          review the full post summary, and tick an explicit consent checkbox before anything is sent to TikTok.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#how-it-works">See how it works</a>
+          <a class="btn" href="#screenshots">View screenshots</a>
+        </div>
+      </div>
+      <aside class="hero-card" aria-label="Posting flow overview">
+        <div class="hero-card-title">What happens on your desktop</div>
+        <ul class="hero-flow">
+          <li><span class="dot"></span> Connect your TikTok account locally</li>
+          <li><span class="dot cyan"></span> Preview the selected 9:16 clip and cover</li>
+          <li><span class="dot violet"></span> Set caption, privacy and interaction options</li>
+          <li><span class="dot"></span> Review the summary and give explicit consent</li>
+          <li><span class="dot cyan"></span> Send to TikTok Drafts or Direct Post</li>
+        </ul>
+      </aside>
     </div>
-  </div>
+  </section>
 
-  <div class="bar"></div>
+  <section class="section section-alt" id="how-it-works">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">How It Works</div>
+        <h2>Four clear steps, one deliberate action at a time</h2>
+        <p class="section-lead">The app never uploads in the background. You stay in control of each clip and each setting.</p>
+      </div>
+      <div class="steps">
+        <article class="step-card">
+          <h3>Connect TikTok</h3>
+          <p>Start the local Login Kit flow. The app generates a CSRF state value and a PKCE verifier, opens TikTok in your browser, and receives the callback on 127.0.0.1:3455/callback/. Only public profile fields (display name, username and avatar when available) are shown in the interface.</p>
+        </article>
+        <article class="step-card">
+          <h3>Select &amp; Preview Clip</h3>
+          <p>Pick one of the exported 9:16 clips from the local TikTok Studio batch folder. The app shows the real vertical video with its cover, duration and resolution, then loads the clip caption into the editor.</p>
+        </article>
+        <article class="step-card">
+          <h3>Configure Settings</h3>
+          <p>Edit the caption with a live character counter. Choose the privacy level from the options returned by TikTok for your account (nothing is preselected). Set Allow Comments, Allow Duet and Allow Stitch, and declare commercial content when needed.</p>
+        </article>
+        <article class="step-card">
+          <h3>Review &amp; Explicit Consent</h3>
+          <p>Check the full summary: clip, caption, privacy, interaction options, destination and account. The primary button stays disabled until you select the explicit consent checkbox.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-  <p><strong>Novanta Minuti</strong> è un progetto editoriale indipendente di clip di calcio
-  d'archivio con telecronaca italiana: rimonte, gol storici e big match.</p>
+  <section class="section" id="features">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Features</div>
+        <h2>Built as a local desktop publishing tool</h2>
+        <p class="section-lead">The interface runs on your machine and talks only to TikTok official endpoints when you ask it to.</p>
+      </div>
+      <div class="features">
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">01</div>
+          <h3>Local desktop processing</h3>
+          <p>Clip scanning, preview and configuration happen on your computer. The dashboard server binds to 127.0.0.1 only and serves media strictly from the allowed local folders.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">02</div>
+          <h3>9:16 preview</h3>
+          <p>See the actual vertical clip with its cover image, duration and resolution before posting. No placeholder or re-encoded copy is sent to TikTok.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">03</div>
+          <h3>Per-post controls</h3>
+          <p>Caption, privacy level, comments, Duet, Stitch and optional commercial content disclosure. When TikTok reports an option as unavailable for your account, the app disables it.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">04</div>
+          <h3>Explicit consent</h3>
+          <p>The submit button is disabled until you select the consent checkbox: “I have reviewed this video and post settings and consent to upload/publish it to my TikTok account.”</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">05</div>
+          <h3>Local OAuth handling</h3>
+          <p>Login uses Login Kit for Desktop with PKCE and a CSRF state check. The callback goes to 127.0.0.1:3455/callback/ and no third-party server is involved.</p>
+        </article>
+        <article class="feature-card">
+          <div class="feature-icon" aria-hidden="true">06</div>
+          <h3>Safe status feedback</h3>
+          <p>The app shows “Uploading…”, then a clean confirmation with the publish ID and simple steps to check the clip in the TikTok app. Errors never expose credentials or technical internals.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-  <p class="muted">Questa pagina raccoglie i documenti legali dello strumento personale
-  <strong>Novanta Minuti Publisher</strong>, usato solo dal titolare del canale per caricare i propri
-  video su TikTok tramite le API ufficiali di TikTok for Developers.</p>
+  <section class="section section-alt" id="screenshots">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Screenshots</div>
+        <h2>A look at the TikTok Publisher screen</h2>
+        <p class="section-lead">Real screenshots of the local TikTok Publisher screen, captured with safe mock account data (display name only) and no live publication.</p>
+      </div>
+      <div class="shots">
+        <figure class="shot">
+          <img src="assets/screenshot-01-connect.png" alt="Account Connection panel with a connected TikTok account shown by display name" loading="lazy" width="1440" height="900">
+          <figcaption>
+            <strong>1 · Account Connection</strong>
+            <span>Local sign-in status, public profile fields and Disconnect button.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshot-02-clip-preview.png" alt="Clip Selector with a vertical 9:16 video preview and cover image" loading="lazy" width="1440" height="900">
+          <figcaption>
+            <strong>2 · Clip Selector &amp; Preview</strong>
+            <span>Choose a 9:16 clip, play the real preview and inspect duration and resolution.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshot-03-post-config.png" alt="Post Configuration with caption counter, privacy dropdown and interaction toggles" loading="lazy" width="1440" height="900">
+          <figcaption>
+            <strong>3 · Post Configuration</strong>
+            <span>Caption, privacy level, Allow Comments / Duet / Stitch and commercial disclosure.</span>
+          </figcaption>
+        </figure>
+        <figure class="shot">
+          <img src="assets/screenshot-04-review-consent.png" alt="Review and Explicit Consent summary with required consent checkbox and submit button" loading="lazy" width="1440" height="900">
+          <figcaption>
+            <strong>4 · Review &amp; Explicit Consent</strong>
+            <span>Full summary before posting, with the required consent checkbox.</span>
+          </figcaption>
+        </figure>
+      </div>
+      <p class="note">Screenshots show the local TikTok Publisher dashboard with safe mock account data in sandbox mode. In the sandbox environment, Direct Post is limited to private SELF_ONLY posts. No clip was published during capture.</p>
+    </div>
+  </section>
 
-  <noscript>
-    <p>JavaScript non è necessario: tutte le pagine sono statiche.</p>
-  </noscript>
+  <section class="section" id="requirements">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="section-kicker">Desktop Requirements &amp; Security</div>
+        <h2>What you need and how your data is handled</h2>
+      </div>
+      <div class="split">
+        <article class="panel">
+          <h3>Desktop requirements</h3>
+          <ul class="list">
+            <li><strong>Operating system:</strong> Windows 10 or Windows 11 desktop.</li>
+            <li><strong>Runtime:</strong> Python 3.12 and a modern browser (Chrome, Edge or Firefox).</li>
+            <li><strong>Local interface:</strong> dashboard server on 127.0.0.1:8787, opened in your browser.</li>
+            <li><strong>OAuth callback:</strong> local port 3455 reserved for 127.0.0.1:3455/callback/.</li>
+            <li><strong>Clip source:</strong> vertical 9:16 MP4 clips exported in the local batch folder.</li>
+            <li><strong>TikTok account:</strong> your own account, authorized with Login Kit.</li>
+          </ul>
+        </article>
+        <article class="panel">
+          <h3>Security and data handling</h3>
+          <ul class="list">
+            <li><strong>No silent background uploads:</strong> nothing is sent to TikTok until you press the submit button after giving explicit consent.</li>
+            <li><strong>Local sign-in:</strong> OAuth 2.0 with PKCE and CSRF state; credentials are stored only on your device.</li>
+            <li><strong>Minimal data:</strong> only your basic public profile and the clip you select are processed.</li>
+            <li><strong>Simple revocation:</strong> use Disconnect in the app or revoke access from your TikTok settings.</li>
+            <li><strong>Local-only dashboard:</strong> the local server accepts connections from 127.0.0.1 and blocks media path traversal.</li>
+            <li><strong>No third-party servers:</strong> clip files and profile data are not sent anywhere except TikTok when you publish.</li>
+          </ul>
+          <p class="note">Read the <a href="privacy.html">Privacy Policy</a> and the <a href="terms.html">Terms of Service</a> for details on data, retention and revocation.</p>
+        </article>
+      </div>
+    </div>
+  </section>
 
-  <div class="cards">
-    <a class="card" href="privacy.html">
-      <strong>Privacy Policy</strong>
-      <small>English · con riassunto in italiano</small>
-    </a>
-    <a class="card" href="terms.html">
-      <strong>Terms of Service</strong>
-      <small>English · con riassunto in italiano</small>
-    </a>
-  </div>
+  <section class="section section-alt" id="support">
+    <div class="wrap">
+      <div class="contact-card">
+        <div>
+          <div class="section-kicker">Contact / Support</div>
+          <h2>Questions about the app or the review</h2>
+          <p>
+            For support, privacy requests or technical questions, open an issue on the project repository or write to
+            <a href="mailto:samirefranco@gmail.com">samirefranco@gmail.com</a>.
+          </p>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="https://github.com/Giovanni27032007/Giovanni27032007.github.io/issues" rel="noopener">Open a GitHub issue</a>
+          <a class="btn" href="privacy.html">Privacy Policy</a>
+          <a class="btn" href="terms.html">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </section>
 
-  <footer>
-    Sito statico informativo. Nessun cookie, nessun tracciamento, nessuna raccolta di dati.
-    Ultimo aggiornamento: 21 dicembre 2026.
-  </footer>
 </main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div>
+      <div class="copyright">Novanta Minuti Publisher — personal desktop tool for publishing the channel's own videos on TikTok. Not affiliated with TikTok.</div>
+    </div>
+    <nav class="footer-links" aria-label="Legal links">
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="terms.html">Terms of Service</a>
+      <a href="#features">Features</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#support">Support</a>
+    </nav>
+  </div>
+</footer>
+
 </body>
 </html>
