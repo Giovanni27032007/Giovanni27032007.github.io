@@ -33,13 +33,13 @@
     <div class="legal-main">
       <a class="back-link" href="index.html">&larr; Back to Novanta Minuti Publisher</a>
       <h1>Privacy Policy</h1>
-      <p class="legal-meta">Novanta Minuti Publisher · Last updated: 25 December 2026 · Page path: /privacy.html</p>
+      <p class="legal-meta">Novanta Minuti Publisher · Last updated: 28 December 2026 · Page path: /privacy.html</p>
       <div class="legal-bar"></div>
 
       <div class="box">
         <p><strong>Summary.</strong> Novanta Minuti Publisher is a personal desktop application operated by the owner of the
         “Novanta Minuti” channel. It is used only to prepare, review and publish the owner's own vertical football clips on
-        the owner's own TikTok account through the official TikTok for Developers APIs (Login Kit and Content Posting API).
+        the owner's own TikTok account through the official TikTok for Developers APIs (Login Kit, Content Posting API and Display API).
         The app does not collect, sell or share personal data of third parties. This website is static and uses no cookies,
         analytics or tracking. Access credentials remain only on the owner's computer.</p>
       </div>
@@ -47,7 +47,7 @@
       <h2>1. Who we are</h2>
       <p>Novanta Minuti Publisher (“the App”) is a personal, non-commercial desktop publishing tool operated by the owner of
       the “Novanta Minuti” channel (“we”, “us”), based in Italy. The App runs locally on the owner's computer and authenticates
-      with the official TikTok for Developers APIs: Login Kit for Desktop and the Content Posting API.</p>
+      with the official TikTok for Developers APIs: Login Kit for Desktop, the Content Posting API and the Display API.</p>
       <p>This website hosts only static information pages: <code>index.html</code>, <code>privacy.html</code> and
       <code>terms.html</code>.</p>
 
@@ -63,17 +63,25 @@
       <p>When the owner signs in with TikTok through Login Kit, TikTok returns only the information the owner authorises. With
       the <code>user.info.basic</code> scope, the App reads the basic profile of the owner's TikTok account: open ID, display name, and username or avatar image only if TikTok returns them for the authorised scope. These public profile fields are
       displayed in the local interface and are saved in a local profile file so the App can show the connected account.</p>
+      <p>With the <code>video.list</code> scope, the App reads the owner's own public videos and basic aggregate metrics through
+      the TikTok Display API (<code>/v2/video/list/</code>): video ID, title, description, creation time, cover/share links,
+      duration, dimensions, and the counters <code>view_count</code>, <code>like_count</code>, <code>comment_count</code> and
+      <code>share_count</code>. This data is stored only in a local dashboard cache to show post-publish performance of the
+      owner's own clips. The TikTok API does not expose saves (<code>save_count</code>), so the App shows <code>N/D</code> for
+      saves and for any metric not returned by TikTok.</p>
       <p>When the owner publishes a clip, the selected video file, its caption and the post settings chosen by the owner
       (privacy level, comments, Duet, Stitch, optional commercial content disclosure) are sent directly to TikTok to perform the
       requested action: upload the clip to the owner's TikTok Drafts / Inbox (<code>video.upload</code>) or Direct Post the clip
       to the owner's TikTok account (<code>video.publish</code>). The App also reads the owner's available posting options from
-      TikTok (<code>creator_info/query</code>) and checks the publish status.</p>
+      TikTok (<code>creator_info/query</code>) and checks the publish status. The App requests the scopes
+      <code>user.info.basic</code>, <code>video.list</code>, <code>video.upload</code> and <code>video.publish</code>.</p>
       <p>TikTok processes this data under its own Privacy Policy and Terms of Service. No such data is transmitted to any other
       party, and no analytics, advertising or crash-reporting service is used.</p>
 
       <h2>4. Use of data</h2>
       <p>Data is used exclusively to provide the functionality requested by the owner: showing the connected account, reading
-      posting options, uploading the selected clip and showing the publish result. We do not use the data for profiling,
+      posting options, uploading the selected clip, showing the publish result and displaying basic post-publish statistics for
+      the owner's own videos. We do not use the data for profiling,
       advertising, resale or any other purpose.</p>
 
       <h2>5. Storage and security</h2>
@@ -85,8 +93,8 @@
       explicit consent checkbox before any file is sent to TikTok.</p>
 
       <h2>6. Data retention and deletion</h2>
-      <p>The App stores only local files on the owner's computer: the OAuth credential file, the saved public profile fields and
-      the local clip metadata. The owner can remove them at any time by pressing <strong>Disconnect</strong> in the App, which
+      <p>The App stores only local files on the owner's computer: the OAuth credential file, the saved public profile fields,
+      the local dashboard cache with aggregate metrics of the owner's own videos, and the local clip metadata. The owner can remove them at any time by pressing <strong>Disconnect</strong> in the App, which
       deletes the local credential and profile files, or by manually deleting the local files. The owner can also revoke the
       App's access at any time from the TikTok account security settings (<em>Settings and privacy → Security and login →
       Manage app permissions</em>).</p>

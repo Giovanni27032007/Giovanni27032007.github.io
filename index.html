@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
-<meta name="description" content="Novanta Minuti Publisher is a Windows desktop tool to prepare, review and publish vertical football clips to TikTok through the official Login Kit and Content Posting APIs.">
+<meta name="description" content="Novanta Minuti Publisher is a Windows desktop tool to prepare, review and publish vertical football clips to TikTok through the official Login Kit, Content Posting and Display APIs.">
 <title>Novanta Minuti Publisher — Desktop TikTok publisher for vertical football clips</title>
 <link rel="stylesheet" href="styles.css">
 </head>
@@ -38,8 +38,8 @@
         <p class="hero-lead">
           Novanta Minuti Publisher is a Windows desktop application that runs locally on your computer.
           It prepares vertical 9:16 football clips, lets you preview each clip in the app, and publishes it to
-          your own TikTok account through the official TikTok for Developers APIs: Login Kit (Desktop OAuth 2.0 with PKCE)
-          and the Content Posting API.
+          your own TikTok account through the official TikTok for Developers APIs: Login Kit (Desktop OAuth 2.0 with PKCE),
+          the Content Posting API and the Display API.
         </p>
         <p class="hero-lead">
           Every upload is started by you. You select the clip, edit the caption, choose the privacy level,
@@ -58,6 +58,7 @@
           <li><span class="dot violet"></span> Set caption, privacy and interaction options</li>
           <li><span class="dot"></span> Review the summary and give explicit consent</li>
           <li><span class="dot cyan"></span> Send to TikTok Drafts or Direct Post</li>
+          <li><span class="dot"></span> Sync basic post stats from the TikTok Display API</li>
         </ul>
       </aside>
     </div>
@@ -88,6 +89,9 @@
           <p>Check the full summary: clip, caption, privacy, interaction options, destination and account. The primary button stays disabled until you select the explicit consent checkbox.</p>
         </article>
       </div>
+      <p class="note">After publishing, with the <code>video.list</code> scope, the app reads the owner's own public videos and basic
+      metrics (views, likes, comments and shares) from the TikTok Display API to update the local dashboard. Saves are not exposed
+      by the TikTok API and show <code>N/D</code>.</p>
     </div>
   </section>
 
@@ -197,7 +201,7 @@
           <ul class="list">
             <li><strong>No silent background uploads:</strong> nothing is sent to TikTok until you press the submit button after giving explicit consent.</li>
             <li><strong>Local sign-in:</strong> OAuth 2.0 with PKCE and CSRF state; credentials are stored only on your device.</li>
-            <li><strong>Minimal data:</strong> only your basic public profile and the clip you select are processed.</li>
+            <li><strong>Minimal data:</strong> only your basic public profile, the list and aggregate metrics of your own public videos, and the clip you select are processed.</li>
             <li><strong>Simple revocation:</strong> use Disconnect in the app or revoke access from your TikTok settings.</li>
             <li><strong>Local-only dashboard:</strong> the local server accepts connections from 127.0.0.1 and blocks media path traversal.</li>
             <li><strong>No third-party servers:</strong> clip files and profile data are not sent anywhere except TikTok when you publish.</li>
